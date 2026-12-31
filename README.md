@@ -2,7 +2,7 @@
 
 Internships and law student summer programs in the US whose own posting states a closing date, sorted by that date. Finance, real estate and law, for summer 2027 and summer 2028. A role with no stated date is not here, and many employers fill roles before the date.
 
-**265 jobs free to open, no account needed.** Updated December 31, 2026, once a day, from employers' own career sites. Click a title, then Apply on its page opens the original posting (it asks for your email the first time). [Search and filter](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=finance-law-internship-deadlines-2027&utm_content=finance-law-internship-deadlines-2027.top-search).
+**265 jobs free to read in full.** Updated December 31, 2026, once a day, from employers' own career sites. Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). [Search and filter](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=finance-law-internship-deadlines-2027&utm_content=finance-law-internship-deadlines-2027.top-search).
 
 **A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=finance-law-internship-deadlines-2027&utm_content=finance-law-internship-deadlines-2027.top-account).
 
