@@ -23,15 +23,9 @@ Jump to: [January 2027, finance and real estate (67)](#january-2027-finance-and-
 
 **Closest lists:** [Summer 2027 Finance Internships and Law Internships](https://github.com/bellavego/summer-2027-internships-finance-law) · [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships) · [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) · [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027)
 
-Finance, real estate and law, for summer 2027 and summer 2028. A role with no stated date is not here, and many employers fill roles before the date.
-
-**243 open postings from 89 employers on our board** (242 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** BMO Capital Markets (28), Morrison Foerster (26), Holland and Hart (12), PulteGroup (11), O'Melveny and Myers (10), Colorado Legal Services (7). 130 postings state pay and 243 state a closing date.
-
 **Other lists.** Finance: [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/finance-law-internship-deadlines-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+Finance, real estate and law, for summer 2027 and summer 2028. A role with no stated date is not here, and many employers fill roles before the date.
 
 ## January 2027, finance and real estate (67)
 
@@ -314,6 +308,14 @@ Finance, real estate and law, for summer 2027 and summer 2028. A role with no st
 | [Pillsbury](https://www.bellavego.com/firms/pillsbury/1l-summer?utm_source=github&utm_medium=list&utm_campaign=finance-law-internship-deadlines-2027&utm_content=finance-law-internship-deadlines-2027.firm) | [2027 1L Summer Scholar - San Francisco](https://www.bellavego.com/jobs/pillsbury-2027-1l-summer-scholar-san-francisco-ae334df?utm_source=github&utm_medium=list&utm_campaign=finance-law-internship-deadlines-2027&utm_content=finance-law-internship-deadlines-2027.role) | San Francisco, CA | 1L | Apr 15 | [Apply](https://www.bellavego.com/jobs/pillsbury-2027-1l-summer-scholar-san-francisco-ae334df?utm_source=github&utm_medium=list&utm_campaign=finance-law-internship-deadlines-2027&utm_content=finance-law-internship-deadlines-2027.apply) |
 | [Travis County Attorney](https://www.bellavego.com/firms/travis-county-attorney/2027-summer?utm_source=github&utm_medium=list&utm_campaign=finance-law-internship-deadlines-2027&utm_content=finance-law-internship-deadlines-2027.firm) | [2027 Summer Clerkship Program](https://www.bellavego.com/jobs/travis-county-attorney-2027-summer-clerkship-program-5e42b93?utm_source=github&utm_medium=list&utm_campaign=finance-law-internship-deadlines-2027&utm_content=finance-law-internship-deadlines-2027.role) | Austin, TX | Summer 2027 | Apr 16 | [Apply](https://www.bellavego.com/jobs/travis-county-attorney-2027-summer-clerkship-program-5e42b93?utm_source=github&utm_medium=list&utm_campaign=finance-law-internship-deadlines-2027&utm_content=finance-law-internship-deadlines-2027.apply) |
 | [Travis County Attorney](https://www.bellavego.com/firms/travis-county-attorney/2027-summer?utm_source=github&utm_medium=list&utm_campaign=finance-law-internship-deadlines-2027&utm_content=finance-law-internship-deadlines-2027.firm) | [2027 Summer Internship for College Students](https://www.bellavego.com/jobs/travis-county-attorney-2027-summer-internship-for-college-students-01a3799?utm_source=github&utm_medium=list&utm_campaign=finance-law-internship-deadlines-2027&utm_content=finance-law-internship-deadlines-2027.role) | Austin, TX | Summer 2027 | Apr 16 | [Apply](https://www.bellavego.com/jobs/travis-county-attorney-2027-summer-internship-for-college-students-01a3799?utm_source=github&utm_medium=list&utm_campaign=finance-law-internship-deadlines-2027&utm_content=finance-law-internship-deadlines-2027.apply) |
+
+## This list in numbers
+
+**243 open postings from 89 employers on our board** (242 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** BMO Capital Markets (28), Morrison Foerster (26), Holland and Hart (12), PulteGroup (11), O'Melveny and Myers (10), Colorado Legal Services (7). 130 postings state pay and 243 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/finance-law-internship-deadlines-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
